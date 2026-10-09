@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:portfolio_app/app_text_styles.dart';
+
+import 'package:portfolio_app/extension.dart';
+import 'package:portfolio_app/l10n/app_localizations.dart';
 
 class MyAppBar extends StatelessWidget {
   const MyAppBar({super.key});
@@ -25,12 +27,7 @@ class AppLogo extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final width = MediaQuery.of(context).size.width;
-    final style = width > 600
-        ? LargeTextStyles().titleLgBold
-        : SmallTextStyles().titleLgBold;
-
-    return Text("Protfolio", style: style);
+    return Text("Protfolio", style: context.textStyles.titleLgBold);
   }
 }
 
@@ -39,7 +36,13 @@ class AppMenus extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Row(children: [Text("Home"), Text("Projects"), Text("About me")]);
+    return Row(
+      children: [
+        Text(context.texts.home),
+        Text(context.texts.projects),
+        Text(context.texts.aboutMe),
+      ],
+    );
   }
 }
 
@@ -53,8 +56,6 @@ class LanguageToggle extends StatelessWidget {
         return [
           PopupMenuItem(child: Text("English")),
           PopupMenuItem(child: Text("Hindi")),
-
-          PopupMenuItem(child: Text("spanish")),
         ];
       },
     );
