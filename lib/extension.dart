@@ -1,6 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:portfolio_app/app_text_styles.dart';
-import 'package:portfolio_app/l10n/app_localizations.dart';
+import 'package:material_ui/material_ui.dart';
 
 enum FormFactorType { mobile, tablet, desktop }
 
@@ -21,16 +19,4 @@ extension StyledContext on BuildContext {
   bool get isMobile => formFactor == FormFactorType.mobile;
   bool get isTablet => formFactor == FormFactorType.tablet;
   bool get isDesktop => formFactor == FormFactorType.desktop;
-  AppTextStyles get textStyles {
-    switch (formFactor) {
-      case FormFactorType.mobile:
-      case FormFactorType.tablet:
-        return SmallTextStyles();
-      case FormFactorType.desktop:
-        return LargeTextStyles();
-    }
-  }
-
-  AppLocalizations get texts =>
-      AppLocalizations.of(this) ?? lookupAppLocalizations(const Locale('en'));
 }
