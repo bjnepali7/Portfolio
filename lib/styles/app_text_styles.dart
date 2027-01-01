@@ -23,7 +23,7 @@ abstract final class AppTextStyles {
   static const buttonSmall = TextStyle(fontSize: 11);
 
   static const heroBadge = TextStyle(
-    color: AppColors.primaryLight,
+    color: AppColors.primaryDeep,
     fontSize: 12,
   );
   static const heroTitle = TextStyle(

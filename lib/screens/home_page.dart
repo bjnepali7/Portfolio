@@ -142,6 +142,7 @@ class _HomePageState extends State<HomePage> {
             colors: [
               AppColors.background,
               AppColors.backgroundShade,
+              AppColors.surfaceHero,
               AppColors.background,
             ],
           ),

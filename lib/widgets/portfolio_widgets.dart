@@ -83,7 +83,7 @@ class ConnectionScreen extends StatelessWidget {
                       label: const Text('Try again'),
                       style: FilledButton.styleFrom(
                         backgroundColor: AppColors.primary,
-                        foregroundColor: AppColors.textPrimary,
+                        foregroundColor: AppColors.textOnPrimary,
                       ),
                     ),
                   ],
@@ -154,7 +154,7 @@ class ProjectLinkErrorScreen extends StatelessWidget {
                           label: const Text('Try link again'),
                           style: FilledButton.styleFrom(
                             backgroundColor: AppColors.primary,
-                            foregroundColor: AppColors.textPrimary,
+                            foregroundColor: AppColors.textOnPrimary,
                           ),
                         ),
                         OutlinedButton(
@@ -415,7 +415,7 @@ class _HeroCopy extends StatelessWidget {
               label: const Text('View My Projects'),
               style: FilledButton.styleFrom(
                 backgroundColor: AppColors.primary,
-                foregroundColor: AppColors.textPrimary,
+                foregroundColor: AppColors.textOnPrimary,
               ),
             ),
             OutlinedButton.icon(
@@ -671,7 +671,7 @@ class _AboutCopy extends StatelessWidget {
           label: const Text('Learn More'),
           style: TextButton.styleFrom(
             backgroundColor: AppColors.primary,
-            foregroundColor: AppColors.textPrimary,
+            foregroundColor: AppColors.textOnPrimary,
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
             textStyle: AppTextStyles.buttonSmall,
           ),
@@ -1517,7 +1517,7 @@ class _ContactFormState extends State<_ContactForm> {
                   label: const Text('Send Message'),
                   style: FilledButton.styleFrom(
                     backgroundColor: AppColors.primary,
-                    foregroundColor: AppColors.textPrimary,
+                    foregroundColor: AppColors.textOnPrimary,
                     textStyle: AppTextStyles.buttonSmall,
                   ),
                 ),
